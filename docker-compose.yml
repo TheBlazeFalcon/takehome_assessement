@@ -1,0 +1,7 @@
+version: '3.8'
+
+services:
+  # TODO: Define your application and any required services
+  app:
+    # build: .
+    pass
